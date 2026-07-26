@@ -1,0 +1,22 @@
+# Core FastAPI + Server
+fastapi
+uvicorn
+pydantic
+
+# AWS SDKs (for Chime, Transcribe, S3, DynamoDB)
+boto3
+botocore
+
+# Audio Processing (for chunking / streaming)
+pydub
+ffmpeg-python
+soundfile
+numpy
+
+# Async + Networking (for streaming to Transcribe)
+aiohttp
+websockets
+
+# Utility Libraries
+python-dotenv
+requests
